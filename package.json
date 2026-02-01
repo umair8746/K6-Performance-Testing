@@ -1,0 +1,17 @@
+{
+  "name": "playwright-k6-performance",
+  "scripts": {
+    "test:ui": "playwright test",
+    "test:load": "k6 run k6/load-test.js",
+    "test:hybrid": "node runner.js",
+    "test:load:report": "k6 run playwright-k6-performance/k6/load-test.js",
+    "test:stress:report": "k6 run playwright-k6-performance/k6/stress-test.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.55.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "k6-html-reporter": "^1.0.0"
+  }
+}

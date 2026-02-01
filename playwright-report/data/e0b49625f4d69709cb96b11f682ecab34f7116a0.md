@@ -1,0 +1,73 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - progressbar [ref=e4]:
+      - img [ref=e5]
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: المنصة الموحدة لقسمة التركة
+        - generic [ref=e15]: تهدف المنصة إلى تيسير العمليات المرتبطة بإدارة التركات وحفظ حقوق الورثة عن طريق أتمتة جميع العمليات المرتبطة بها من خلال نظام متكامل ومحوكم.
+      - generic [ref=e16]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e22]: "0"
+            - generic [ref=e23]: طلبات حالية
+          - img [ref=e24]
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - generic [ref=e35]: "0"
+            - generic [ref=e36]: طلبات مكتملة
+          - img [ref=e37]
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: "0"
+            - generic [ref=e53]: العدد الإجمالي لوثائق حصر الورثة
+          - img [ref=e54]
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: أحدث الطلبات
+          - link "جميع الطلبات" [ref=e65] [cursor=pointer]:
+            - /url: /my-orders
+            - generic [ref=e66] [cursor=pointer]:
+              - paragraph [ref=e67] [cursor=pointer]: جميع الطلبات
+              - img [ref=e68] [cursor=pointer]
+        - generic [ref=e70]:
+          - img [ref=e71]
+          - generic [ref=e76]: لا يوجد طلبات
+      - generic [ref=e77]: أبرز خدمات المنصة الإلكترونية
+      - generic [ref=e78]:
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - generic [ref=e86]: حصر ورثة
+            - generic [ref=e87]: يمكنك البدء في خدمتنا حصر الورثة الآن
+          - generic [ref=e89] [cursor=pointer]:
+            - generic [ref=e90] [cursor=pointer]: تصفح تفاصيل الخدمة
+            - img [ref=e91] [cursor=pointer]
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic [ref=e101]: حصر تركة
+            - generic [ref=e102]: يمكنك البدء في خدمتنا حصر تركة الآن
+          - generic [ref=e104] [cursor=pointer]:
+            - generic [ref=e105] [cursor=pointer]: تصفح تفاصيل الخدمة
+            - img [ref=e106] [cursor=pointer]
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - generic [ref=e116]: تقسيم تركة
+            - generic [ref=e117]: يمكنك البدء في خدمتنا تقسيم تركة الآن
+          - generic [ref=e119] [cursor=pointer]:
+            - generic [ref=e120] [cursor=pointer]: تصفح تفاصيل الخدمة
+            - img [ref=e121] [cursor=pointer]
+  - alert [ref=e126]:
+    - generic [ref=e127]:
+      - img [ref=e128]
+      - generic [ref=e131]: لقد انتهت صلاحية الرمز المميز الخاص بك، يرجى تسجيل الدخول مرة أخرى
+      - button "Close" [active] [ref=e133] [cursor=pointer]:
+        - img [ref=e134] [cursor=pointer]
+  - dialog [ref=e137]:
+    - generic [ref=e141]:
+      - paragraph [ref=e143]: "{ \"refresh\": [ \"لا يمكن لهذا الحقل ان يكون فارغاً null.\" ] }"
+      - button "العودة" [ref=e145] [cursor=pointer]:
+        - generic [ref=e146] [cursor=pointer]: العودة
+```
