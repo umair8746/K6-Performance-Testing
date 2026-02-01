@@ -201,7 +201,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 📧 Contact
 
 For issues, questions, or contributions, please contact:
-- Email: muhammad.umair@azm.dev
+- Email: m.umair8746@gmail.com
 
 ---
 
